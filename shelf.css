@@ -1,0 +1,23 @@
+:root{--ink:#000;--paper:#f0efec;--accent:#d9c6aa}
+.hero{min-height:660px;min-height:max(570px,calc(100svh - 64px));background:#000;isolation:isolate;display:grid;place-items:center}
+.hero h1{z-index:1;text-shadow:0 2px 28px #000;font-size:clamp(52px,15vw,210px);letter-spacing:-.095em;pointer-events:none}
+.hero-meta,.hero .enter{z-index:1}
+.chapter{position:relative;border-top:1px solid var(--line);padding-top:22px}
+.chapter h2{padding-right:100px}
+.shelf-tools{position:absolute;top:22px;right:0;display:flex;gap:6px}
+.shelf-tools button{border-radius:50%;width:42px;height:42px;padding:0}
+.shelf-tools button:disabled{opacity:.35;cursor:default}
+.projects{display:flex;align-items:flex-start;gap:clamp(12px,2vw,26px);overflow-x:auto;scroll-snap-type:x mandatory;padding:7px 2px 20px;scrollbar-color:#585858 #171717}
+.project{flex:0 0 clamp(245px,32vw,430px);min-width:0;scroll-snap-align:start}
+.project summary{position:relative}
+.project summary>img{border:1px solid #ffffff25;border-left:4px solid #555;border-radius:3px 5px 5px 3px;box-shadow:5px 5px 0 #151515;aspect-ratio:4/3;background:#101010;transition:filter .25s}
+.project summary>div{align-items:start;margin-top:12px}
+.project h3{margin:0}
+.frames{margin-block:18px 4px}
+.site-end{display:flex;justify-content:space-between;gap:15px;border-top:1px solid var(--line);padding:30px 5%}
+.profile{width:min(1280px,90vw);margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(25px,7vw,110px);align-items:center;padding-block:clamp(34px,7vw,108px)}
+.profile figure{margin:0}.profile img{display:block;width:100%;height:auto}
+.profile h1{font-size:clamp(42px,7vw,108px);margin:0 0 25px;line-height:1;letter-spacing:-.065em}
+.profile p{line-height:1.8;color:#d0ceca}.profile .credential{color:var(--paper);font-weight:700}
+.profile article>a{display:inline-block;margin-top:18px;border-bottom:1px solid;padding-bottom:5px}
+@media(max-width:640px){.hero{min-height:500px}.chapter h2{min-height:44px}.profile{grid-template-columns:1fr}.profile figure{max-width:460px}}

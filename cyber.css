@@ -1,0 +1,30 @@
+:root{--ink:#101426;--paper:#eef3ff;--accent:#a6f7fa;--line:#a0cfff40}
+.cinema-hero{background:#202b54}
+.cinema-images img{object-position:35% center;filter:saturate(.8) contrast(.99)}
+.cinema-images::after{background:linear-gradient(90deg,#14223c3b 5%,#1520435c 42%,#152040da 68%,#151c38f5),linear-gradient(0deg,#202a55,transparent 25%),linear-gradient(135deg,#53d1df4d,#42176a4d);box-shadow:inset 0 -100px 150px -95px #101426}
+.cinema-hero::after{content:"";position:absolute;inset:79px 4% 64px;pointer-events:none;border:1px solid #b7dafa34;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),#b7dafa15 calc(25% - 1px) 25%);z-index:-1}
+.cinema-nav{padding-inline:4%;gap:10px;background:linear-gradient(#151c39b8,transparent)}
+.cinema-nav.scrolled{background:#13192fef}
+.cinema-nav .wordmark{position:static;transform:none;margin-right:auto;order:-1}
+.cyber-links{display:flex;position:absolute;left:50%;transform:translateX(-50%);gap:30px;font-size:14px}
+.cinema-menu[open]{background:#161c38}
+.pill{background:#19253dbb;border-color:#9bd9f36e}
+.cyber-center{width:100%;display:flex;justify-content:flex-end;align-items:center;gap:clamp(18px,3vw,44px);padding:110px 9%;text-align:left}
+.cyber-content{width:min(100%,468px);padding:25px 28px;background:linear-gradient(140deg,#4c609e42,#151e3dce);border:1px solid #a0ccfa66;box-shadow:0 20px 70px #11173055;backdrop-filter:blur(12px)}
+.cyber-center h1{font:500 13px/1.5 "Avenir Next","PingFang SC",sans-serif;letter-spacing:.12em;margin:0 0 16px;color:var(--accent);text-shadow:none}
+.cyber-slides{display:grid}
+.cyber-slide{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .5s,transform .5s,visibility .5s}
+.cyber-slide.is-current{opacity:1;visibility:visible;transform:none}
+.cyber-slide h2{font-size:clamp(30px,4vw,56px);line-height:1.12;letter-spacing:-.045em;font-weight:400;margin:0 0 22px}
+.cyber-slide em{color:#b5faff;font-family:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
+.cyber-controls{display:flex;gap:4px;margin-top:14px}
+.cyber-controls button{width:36px;height:36px;border:0;padding:0;display:grid;place-items:center}
+.cyber-controls button::after{content:"";height:5px;width:14px;background:#a7b4d2;border-radius:4px;transition:background .25s,width .25s}
+.cyber-controls button[aria-pressed=true]::after{width:25px;background:#afffff;box-shadow:0 0 14px #6bfbfa}
+.cyber-orbit{flex:none;width:84px;aspect-ratio:1;align-self:flex-start;margin-top:-16px;border:1px dashed #b7f8ffba;border-radius:50%;display:grid;place-items:center;background:#6289b635;animation:orbit-turn 20s linear infinite}
+.cyber-orbit i{display:block;width:62%;aspect-ratio:1;border:1px solid #a6f7fa;border-radius:50%;box-shadow:0 0 18px #a6f7fa7a,inset 0 0 14px #a6f7fa66;transform:rotateX(52deg)}
+@keyframes orbit-turn{to{transform:rotate(360deg)}}
+.cinema-bottom{inset-inline:4%;border-top:1px solid var(--line);padding-top:10px}
+.home-profile{background:radial-gradient(ellipse at 15% 30%,#24314e,#101426 69%)}
+@media(max-width:720px){.cyber-links,.cyber-orbit{display:none}.cyber-center{justify-content:center;padding-inline:7%;align-self:end;padding-block:80px 92px}.cyber-content{padding:17px 19px}.cinema-images img{object-position:40% 32%}.cinema-images::after{background:linear-gradient(0deg,#182345,transparent 100%)}}
+@media(prefers-reduced-motion:reduce){.cyber-orbit{animation:none}.cyber-slide,.cyber-controls button::after{transition:none}}
